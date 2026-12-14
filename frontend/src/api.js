@@ -1,0 +1,4 @@
+const base=(import.meta.env.VITE_API_ORIGIN??'').replace(/\/$/,'');
+export function periodPath(site,period){return '/sites/'+encodeURIComponent(site)+'/periods/'+encodeURIComponent(period);}
+export function sanitizeItem(i){const {id,category,name,location,status,notes,date}=i;return {id,category,name,location,status,notes,date};}
+export async function request(key,path,opts={}){const r=await fetch(base+'/api/v1'+path,{cache:'no-store',...opts,headers:{Authorization:'Bearer '+key,...(opts.body?{'Content-Type':'application/json'}:{})}});if(!r.ok){const msg={401:'Clave inválida o sesión no autorizada.',403:'No tienes permiso para esta acción.',409:'Hay una versión más reciente. No se guardó. Conserva tu trabajo exportando JSON antes de recargar.',404:'No se encontró el servicio, CAC o periodo.'}[r.status]??('Error del servidor ('+r.status+').');throw new Error(msg);}return r.json();}
