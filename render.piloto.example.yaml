@@ -1,0 +1,28 @@
+# Plantilla de revisión. No es render.yaml y no se aplicó.
+# Solo datos ficticios. Revisar límites antes de crear recursos.
+services:
+  - type: web
+    name: syh-recorridos-api-piloto
+    runtime: python
+    region: oregon
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn 'app:application_from_environment()' --bind "0.0.0.0:$PORT" --workers 2
+    healthCheckPath: /healthz
+    autoDeployTrigger: 'off'
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: syh-recorridos-db-piloto
+          property: connectionString
+      - key: SYH_ACCESS_JSON
+        sync: false
+      - key: SYH_ALLOWED_ORIGINS
+        sync: false
+databases:
+  - name: syh-recorridos-db-piloto
+    region: oregon
+    plan: free
+    postgresMajorVersion: '17'
+    ipAllowList: []
