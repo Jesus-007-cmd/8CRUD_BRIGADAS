@@ -1,0 +1,43 @@
+EDITOR LOCAL DE PLANTILLAS · SEGURIDAD E HIGIENE
+
+1. En la computadora con Python 3, abre esta carpeta en VS Code o Terminal.
+2. Instala el requisito con: python -m pip install -r requirements.txt
+3. Ejecuta: python plantillas.py
+4. Abre http://127.0.0.1:8765 y elige un Word .docx o Excel .xlsx autorizado.
+5. Opcional: importa el JSON exportado por el recorrido para copiar una fecha,
+   ubicación, periodo o nota al campo de la plantilla que elijas. No se
+   copian resultados de cumplimiento ni firmas.
+6. Busca un campo, selecciónalo y ajusta su valor. Descarga la copia BORRADOR_.
+7. Abre esa copia en Office y comprueba diseño, fechas, resultados y firmas.
+   Este módulo no completa ni certifica un recorrido.
+
+No contiene los formatos de trabajo ni los sube fuera de este equipo. La app
+de recorridos maneja fotos y estado en el navegador por separado. Este editor
+conserva fórmulas y miembros no editados del archivo, pero no edita fórmulas,
+celdas nuevas, celdas de error o fechas ISO, hojas protegidas, gráficos,
+imágenes, documentos cifrados o firmados digitalmente ni archivos .xls.
+En Word edita párrafos con texto normal del cuerpo y encabezados/pies.
+En Excel, edita valores existentes, no fórmulas ni lógica de validación;
+las fechas numéricas deben revisarse como tales en Office. No se modifica
+archivo de origen. Los formatos antiguos .xls quedan fuera de esta versión.
+
+Render queda para una etapa posterior. Diseño recomendado:
+- Solo un espacio privado con autenticación y roles: inspector puede editar
+  su recorrido; revisor revisa; auditor tiene solo lectura.
+- Base persistente para sedes, equipos, checklist, responsables, revisiones
+  y eventos de auditoría. Guardar evidencia por revisión con identificador,
+  fecha y origen; el archivo histórico no se reemplaza al cambiar la foto.
+- Archivos y fotos en almacenamiento privado, no en un disco efímero ni
+  en GitHub público. Entregar enlaces temporales solo a quienes tengan acceso.
+- Ningún punto inicia con “sin cambios”. Foto de referencia y evidencia
+  del periodo no son equivalentes; no marcar cumplimiento por el solo hecho
+  de subir una foto, copiar una fecha o exportar un reporte.
+- No activado, no aprobado para alojar información de trabajo y sin costo
+  externo contratado. Antes del piloto real, validar políticas internas y
+  conservación de documentos con la comisión responsable.
+
+Referencias para elaborar la ayuda, no sustituyen capacitación:
+DOF NOM-019-STPS-2011, recorridos y actas:
+https://dof.gob.mx/normasOficiales/4363/stps/stps.htm
+DOF NOM-002-STPS-2010, revisión de extintores:
+https://dof.gob.mx/normasOficiales/4228/stps.htm
