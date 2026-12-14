@@ -1,0 +1,24 @@
+PRUEBA LOCAL · RECORRIDOS DE SEGURIDAD E HIGIENE
+
+1. Extrae todo el ZIP en Windows. No se abre la app desde dentro del ZIP.
+2. En VS Code, abre la carpeta extraída y el menú Terminal > Nueva terminal.
+3. Si ya tienes Python, ejecuta:
+      py -m pip install -r tools/plantillas/requirements.txt
+      py iniciar.py
+   Si tu equipo usa el comando python en lugar de py, sustituye py por python.
+4. Abre en Chrome http://127.0.0.1:8768/ .
+   Desde «Vista para revisión» puedes abrir el editor local de plantillas.
+5. Para parar, vuelve a la terminal y presiona Ctrl + C.
+
+Ruta rápida:
+- Elige mes y una sección, por ejemplo Extintores o Baños.
+- Edita la ubicación y anota lo que realmente revisaste.
+- Adjunta como evidencia del periodo una foto nueva autorizada, o mantén una foto de referencia aparte.
+- Descarga el JSON del recorrido. En el editor abre una plantilla DOCX/XLSX
+  y carga el JSON para copiar solo los datos que selecciones a la copia BORRADOR_.
+
+No envía información ni se conecta a Render. No existen respaldos remotos ni
+registro de auditoría compartido. Si borras datos del navegador, se pierde el
+historial local. El ZIP no contiene los formatos, fotografías, resultados
+ni firmas de trabajo. Usa el material ficticio para probar antes de decidir
+con la comisión si es apropiado guardar evidencia real.
