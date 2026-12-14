@@ -1,0 +1,11 @@
+import extintores from './extintores.js';
+import humo from './humo.js';
+import banos from './banos.js';
+import lamparas from './lamparas.js';
+import locativas from './locativas.js';
+import estantes from './estantes.js';
+import senales from './senales.js';
+import limpieza from './limpieza.js';
+import comedor from './comedor.js';
+import escaleras from './escaleras.js';
+export const formats=[extintores,humo,banos,lamparas,locativas,estantes,senales,limpieza,comedor,escaleras];
